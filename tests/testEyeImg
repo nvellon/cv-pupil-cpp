@@ -1,5 +1,0 @@
-#!/bin/sh
-
-g++ -o eyeImgTest testEyeImg.cpp ../src/eye/tracker.cpp ../src/eye/haardetection.cpp `pkg-config --cflags --libs opencv`
-
-./eyeImgTest
